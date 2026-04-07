@@ -1,0 +1,11 @@
+[
+    {
+        "id": "ab7753fa-297a-4d7d-b635-15a997374cc6",
+        "action_type": "deposit",
+        "sender_name": null,
+        "receiver_name": "Teo",
+        "amount": 5,
+        "status": "completed",
+        "created_at": "2026-04-07 06:35:42.677363"
+    }
+]

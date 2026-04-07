@@ -1,0 +1,20 @@
+[
+    {
+        "id": "16db9aca-168d-45f0-a7a6-c6a2e16b7de6",
+        "name": "Teo",
+        "account_number": "9860180105605521",
+        "balance": 1555,
+        "username": "teo07",
+        "password": "teo.o33",
+        "created_at": "2026-04-07 06:35:12.315791"
+    },
+    {
+        "id": "fbe67097-257e-47e4-ad6d-c1a9a2fd571a",
+        "name": "ee",
+        "account_number": "123",
+        "balance": 10,
+        "username": "ee",
+        "password": "ee",
+        "created_at": "2026-04-07 06:35:12.315827"
+    }
+]
